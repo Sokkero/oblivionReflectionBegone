@@ -25,6 +25,10 @@ and add the line ReflectionBegone.esp to Plugins.txt in that folder, below Altar
 
 Uninstall: delete the file and remove the line from Plugins.txt.
 
+Already in a game? Creatures that were already spawned in your save keep their old ability.
+Newly spawned ones, like summons or creatures in places you have not visited yet, get the new
+defences.
+
 
 CREDITS
 -------

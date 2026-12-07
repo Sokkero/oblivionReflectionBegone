@@ -27,6 +27,7 @@ Each of them gets a plain defence in its place, so they stay tough, but your own
 [/list]
 Manual install: copy [b]ReflectionBegone.esp[/b] into [b]Oblivion Remastered\OblivionRemastered\Content\Dev\ObvData\Data\[/b] and add the line [b]ReflectionBegone.esp[/b] to [b]Plugins.txt[/b] in that folder, below AltarESPMain.esp.
 Uninstall: delete the file and remove the line from Plugins.txt.
+Already in a game? Creatures that were already spawned in your save keep their old ability. Newly spawned ones, like summons or creatures in places you have not visited yet, get the new defences.
 
 [size=4][b]Credits[/b][/size]
 Made by Sokkero.
