@@ -1,0 +1,8 @@
+# dot folders
+.claude/
+.idea/
+.vscode/
+
+# files
+*.zip
+CLAUDE.md
