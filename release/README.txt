@@ -33,8 +33,10 @@ defences.
 CREDITS
 -------
 Made by Sokkero.
-Based on the idea of Reflect Begone for the original Oblivion. That plugin does not work with
-the Remastered, so this one recreates it on top of the Remastered's data.
+Directly based on Reflect Begone by gratuitousHair (2022), the same mod for the original
+Oblivion: https://www.nexusmods.com/oblivion/mods/51734
+That plugin does not work with the Remastered, so this one recreates it on top of the
+Remastered's data.
 
 
 LICENCE

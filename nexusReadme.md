@@ -31,6 +31,6 @@ Already in a game? Creatures that were already spawned in your save keep their o
 
 [size=4][b]Credits[/b][/size]
 Made by Sokkero.
-Based on the idea of [b]Reflect Begone[/b] for the original Oblivion. That plugin does not work with the Remastered, so this one recreates it on top of the Remastered's data.
+Directly based on [url=https://www.nexusmods.com/oblivion/mods/51734][b]Reflect Begone[/b][/url] by gratuitousHair (2022), the same mod for the original Oblivion. That plugin does not work with the Remastered, so this one recreates it on top of the Remastered's data.
 GPL-3.0-or-later, source on [url=https://github.com/Sokkero/OblivionReflectionBegone]GitHub[/url].
 ```

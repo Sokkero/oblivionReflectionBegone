@@ -39,7 +39,7 @@ Flesh Atronachs from the Shivering Isles have their own abilities and are not ch
 The records are copies of the versions in `AltarESPMain.esp`, with only their effects changed. The new effects are set at the top of `tools/make_esp.py`.
 
 ## Credits
-Based on the idea of **Reflect Begone** for the original The Elder Scrolls IV: Oblivion. That plugin does not work with the Remastered, so this one recreates it on top of the Remastered's data.
+Directly based on [**Reflect Begone**](https://www.nexusmods.com/oblivion/mods/51734) by gratuitousHair (2022), the same mod for the original The Elder Scrolls IV: Oblivion. That plugin does not work with the Remastered, so this one recreates it on top of the Remastered's data.
 
 ## Licence
 GPL-3.0-or-later, see `LICENSE` and `NOTICE.md`.
